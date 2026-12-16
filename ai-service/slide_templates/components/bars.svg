@@ -1,0 +1,10 @@
+<svg viewBox="0 0 1280 720">
+  <rect x="0" y="0" width="1280" height="720" fill="{{paper}}"/>
+  <path d="M400 235 V472 M570 235 V472 M740 235 V472 M910 235 V472" fill="none" stroke="{{line}}"/>
+  <rect x="400" y="280" width="340" height="36" fill="{{accent}}"/>
+  <rect x="400" y="364" width="170" height="36" fill="{{accent2}}"/>
+  <text x="375" y="306" text-anchor="end" font-size="26" fill="{{ink}}">甲组</text>
+  <text x="375" y="390" text-anchor="end" font-size="26" fill="{{ink}}">乙组</text>
+  <text x="756" y="306" font-size="22" fill="{{ink}}">20 厘米</text>
+  <text x="586" y="390" font-size="22" fill="{{ink}}">10 厘米</text>
+</svg>

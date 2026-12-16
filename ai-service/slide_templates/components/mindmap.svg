@@ -1,0 +1,8 @@
+<svg viewBox="0 0 1280 720">
+  <rect x="0" y="0" width="1280" height="720" fill="{{paper}}"/>
+  <path d="M490 360 C370 360 376 238 302 238 M790 360 C910 360 904 482 978 482" fill="none" stroke="{{accent2}}" stroke-width="4"/>
+  <rect x="490" y="317" width="300" height="86" rx="24" fill="{{tint}}" stroke="{{accent}}"/>
+  <text x="640" y="370" text-anchor="middle" font-size="34" fill="{{ink}}" font-weight="700">中心概念</text>
+  <text x="286" y="246" text-anchor="end" font-size="25" fill="{{ink}}">实例</text>
+  <text x="996" y="490" font-size="25" fill="{{ink}}">解释</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg viewBox="0 0 1280 720">
+  <rect x="0" y="0" width="1280" height="720" fill="{{paper}}"/>
+  <path d="M180 380 C380 360 435 430 635 390 C835 350 910 390 1090 355" fill="none" stroke="{{accent2}}" stroke-width="3"/>
+  <circle cx="180" cy="380" r="10" fill="{{accent}}"/>
+  <circle cx="635" cy="390" r="10" fill="{{accent}}"/>
+  <circle cx="1090" cy="355" r="10" fill="{{accent}}"/>
+  <text x="180" y="335" text-anchor="middle" font-size="26" fill="{{ink}}">起点</text>
+  <text x="635" y="443" text-anchor="middle" font-size="26" fill="{{ink}}">变化</text>
+  <text x="1090" y="310" text-anchor="middle" font-size="26" fill="{{ink}}">结果</text>
+</svg>

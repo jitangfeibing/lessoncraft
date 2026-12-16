@@ -1,0 +1,11 @@
+<svg viewBox="0 0 1280 720">
+  <rect x="0" y="0" width="1280" height="720" fill="{{paper}}"/>
+  <rect x="124" y="212" width="1032" height="60" fill="{{tint}}"/>
+  <path d="M124 272 H1156 M124 342 H1156 M124 412 H1156 M430 212 V412 M792 212 V412" fill="none" stroke="{{line}}" stroke-width="2"/>
+  <text x="146" y="250" font-size="24" fill="{{ink}}" font-weight="700">观察项</text>
+  <text x="450" y="250" font-size="24" fill="{{ink}}" font-weight="700">样本 A</text>
+  <text x="812" y="250" font-size="24" fill="{{ink}}" font-weight="700">样本 B</text>
+  <text x="146" y="317" font-size="23" fill="{{ink}}">长度（厘米）</text>
+  <text x="768" y="317" text-anchor="end" font-size="23" fill="{{ink}}">8.2</text>
+  <text x="1136" y="317" text-anchor="end" font-size="23" fill="{{ink}}">9.7</text>
+</svg>

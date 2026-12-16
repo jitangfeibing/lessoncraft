@@ -1,0 +1,9 @@
+<svg viewBox="0 0 1280 720">
+  <rect x="0" y="0" width="1280" height="720" fill="{{paper}}"/>
+  <rect x="74" y="200" width="530" height="350" fill="{{tint}}"/>
+  <path d="M601 200 V550 M658 280 H1172" stroke="{{line}}" stroke-width="2" fill="none"/>
+  <rect x="1090" y="211" width="55" height="9" fill="{{accent}}"/>
+  <text x="115" y="323" font-size="46" fill="{{ink}}" font-weight="700">关键引文</text>
+  <text x="658" y="252" font-size="29" fill="{{ink}}" font-weight="700">观察证据</text>
+  <text x="658" y="339" font-size="24" fill="{{sub}}">将解释与证据对齐</text>
+</svg>

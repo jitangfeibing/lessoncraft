@@ -1,0 +1,506 @@
+[
+  {
+    "id": "editorial-warm",
+    "name": "人文杂志 · 宣纸朱砂",
+    "category": "语文人文",
+    "description": "暖白纸面、朱砂批注和跨栏主视觉，适合精读与人物赏析。",
+    "visualMotif": "按杂志跨页组织。大标题偏左，右侧放情境主图。重点句独立排版，用朱砂细线作批注，图注靠近图像，段落间留白。",
+    "imageStyle": "Fine gouache and rice-paper collage × warm ivory, vermilion and umber × tactile humanities editorial with authentic details and quiet side light",
+    "cover": "frame",
+    "colors": {
+      "paper": "FAF4E8",
+      "surface": "FFFAF1",
+      "ink": "28201B",
+      "sub": "68594F",
+      "accent": "A33D2D",
+      "accent2": "987151",
+      "tint": "F0E2CE",
+      "dark": "552A24",
+      "line": "D6BDA8",
+      "headerInk": "FFFAF1"
+    },
+    "styleGuide": {
+      "motif": "editorial",
+      "layoutRhythm": "标题贴左栏，人物图或引文跨进右栏；叙述页和短引文页交替。",
+      "decorativeMotifs": "朱砂校注、细分栏线和纸面留白。",
+      "typography": "大号宋体标题，正文用清楚的黑体，引文用宋体。",
+      "antiPatterns": "同尺寸卡片填满页面，或把原文全段置于主视觉上。"
+    }
+  },
+  {
+    "id": "documentary-dark",
+    "name": "纪实大片 · 深海鎏金",
+    "category": "公开示范",
+    "description": "深海蓝铺底，鎏金细线突出主体，适合事件叙事和示范课。",
+    "visualMotif": "用电影式主视觉掌控页面，深蓝托起暖金标题与米白正文。图像偏右或居中，文字置于暗区。分镜以细金切线和时间点串联。",
+    "imageStyle": "Cinematic documentary photography × deep navy, slate and soft gold × realistic fieldwork or historical reenactment with a grounded focal point",
+    "cover": "split",
+    "colors": {
+      "paper": "101E30",
+      "surface": "192D43",
+      "ink": "F3EEE5",
+      "sub": "BBC8D4",
+      "accent": "F3CA80",
+      "accent2": "78AAB9",
+      "tint": "213D51",
+      "dark": "0A1625",
+      "line": "415973",
+      "headerInk": "101E30"
+    },
+    "styleGuide": {
+      "motif": "cinema",
+      "layoutRhythm": "以一张远景抛出情境，再用局部证据和水平时间轴推进。",
+      "decorativeMotifs": "深海底色、鎏金水平线、深浅景层。",
+      "typography": "粗黑体大标题，米白正文，金色小图注。",
+      "antiPatterns": "高饱和色互相争抢，或让字幕压住主体。"
+    }
+  },
+  {
+    "id": "chalk-studio",
+    "name": "黑板研学 · 粉笔手绘",
+    "category": "理科探究",
+    "description": "墨绿板面、粉笔线条和手绘箭头，适合实验观察与推导。",
+    "visualMotif": "墨绿板面配粉笔白，用两三条不规则短线表现笔触。暖黄圈住关键变量，薄荷色箭头连接推导。沿曲线分布节点，图注与图形留出间隔。",
+    "imageStyle": "Dry chalk sketches with grain × forest green, cream, yellow and mint × hands-on school science and accurate apparatus on a chalkboard",
+    "cover": "split",
+    "colors": {
+      "paper": "1D2C26",
+      "surface": "253830",
+      "ink": "F3F0E5",
+      "sub": "BCC9BB",
+      "accent": "F4D37F",
+      "accent2": "9BD1B1",
+      "tint": "2D4338",
+      "dark": "13221C",
+      "line": "536A5D",
+      "headerInk": "1D2C26"
+    },
+    "styleGuide": {
+      "motif": "chalk",
+      "layoutRhythm": "以猜想引出观察，由居中环绕推导切换为草图与记录并置。",
+      "decorativeMotifs": "双道干粉笔线、手划圈、薄荷箭头和边角短线。",
+      "typography": "粉笔感标题可以放大，正文使用高对比无衬线。",
+      "antiPatterns": "精准的亮白表格占据整块黑板，或拟真粉笔纹理干扰阅读。"
+    }
+  },
+  {
+    "id": "swiss-academic",
+    "name": "瑞士网格 · 学术极简",
+    "category": "新授讲学",
+    "description": "不对称网格、大号标题和钴蓝标尺，适合讲授概念和比较数据。",
+    "visualMotif": "以十二列网格对齐，标题与正文共享左边界。用细线、空白和数字组织信息，每页只强调一个焦点。使用平直边缘和严谨比例。",
+    "imageStyle": "Precision cut-paper and flat vector illustration × off-white, black and cobalt × geometric textbook diagrams and neatly staged academic objects",
+    "cover": "band",
+    "colors": {
+      "paper": "F7F8F5",
+      "surface": "FFFFFF",
+      "ink": "191E25",
+      "sub": "514C49",
+      "accent": "2C49B8",
+      "accent2": "4F6775",
+      "tint": "E7EBF6",
+      "dark": "243356",
+      "line": "C7CCDA",
+      "headerInk": "FFFFFF"
+    },
+    "styleGuide": {
+      "motif": "swiss",
+      "layoutRhythm": "紧贴左基线，切换不对称双列和整幅数据焦点，同类概念保持同宽。",
+      "decorativeMotifs": "直角色面、列标尺、单线分隔和醒目的数字。",
+      "typography": "以同一无衬线家族的字重区分大标题、正文和数字。",
+      "antiPatterns": "居中齐排、装饰性渐变和无信息的圆角容器。"
+    }
+  },
+  {
+    "id": "lessoncraft-fresh",
+    "name": "课工坊青禾 · 现代课堂",
+    "category": "新授讲学",
+    "description": "清浅青绿、温和曲线和开放留白，适合日常新授与归纳。",
+    "visualMotif": "墨绿标题和奶白底形成层级，沿青禾色曲线节点组织知识关系。可用轻量圆角块聚合内容，底部留白。次要信息用清晰灰绿小字。",
+    "imageStyle": "Soft editorial vector with fine paper grain × sage, oatmeal and fresh teal × everyday school materials in a warm classroom",
+    "cover": "open",
+    "colors": {
+      "paper": "F9F7F0",
+      "surface": "FFFFFF",
+      "ink": "18332E",
+      "sub": "4C6962",
+      "accent": "1D705C",
+      "accent2": "619B69",
+      "tint": "E5EFE9",
+      "dark": "163D34",
+      "line": "C5DACF",
+      "headerInk": "FFFFFF"
+    },
+    "styleGuide": {
+      "motif": "organic",
+      "layoutRhythm": "开场用一条开放曲线引路，概念分支和归纳卡片保持呼吸空间。",
+      "decorativeMotifs": "青禾色弧线，浅绿叶形和平圆节点。",
+      "typography": "黑体标题，常规正文，关键词用墨绿加粗。",
+      "antiPatterns": "重复同样的卡片网格，或用低对比浅字展示定义。"
+    }
+  },
+  {
+    "id": "stem-blueprint",
+    "name": "科创蓝图 · 理性探究",
+    "category": "理科探究",
+    "description": "工程网格、蓝色尺寸线和透视图，适合科学流程与技术结构。",
+    "visualMotif": "用淡蓝细网格组织器材、爆炸图与信息流，轮廓用深蓝，尺寸线用细青色。以局部放大和轴测图突出观察点，网格避开正文。",
+    "imageStyle": "Isometric engineering drawings and technical linework × ice blue, navy and cyan × credible lab apparatus and classroom prototypes",
+    "cover": "band",
+    "colors": {
+      "paper": "EAF4FD",
+      "surface": "F8FCFF",
+      "ink": "132C49",
+      "sub": "47617D",
+      "accent": "1D57A0",
+      "accent2": "167E91",
+      "tint": "D8EAF9",
+      "dark": "152F50",
+      "line": "ABC9E4",
+      "headerInk": "FFFFFF"
+    },
+    "styleGuide": {
+      "motif": "blueprint",
+      "layoutRhythm": "以一幅结构图定位关系，再放大关键部件并在相邻栏记录量值。",
+      "decorativeMotifs": "工程格、直角角标、尺寸刻线和轴测线稿。",
+      "typography": "无衬线标题，蓝色技术标注与数字等宽对齐。",
+      "antiPatterns": "重填充遮住尺度线，或用透视图代替可比较数值。"
+    }
+  },
+  {
+    "id": "oriental-ink",
+    "name": "水墨国风 · 诗意文史",
+    "category": "语文人文",
+    "description": "水墨远山、浅赭留白和朱印点睛，适合古诗文与历史讲述。",
+    "visualMotif": "以近深远浅的墨色剪影构成山水，细笔只点出轮廓。在留白处安放横排诗句或历史脉络，以小块朱印点睛。文字避开复杂画面。",
+    "imageStyle": "Wet ink wash and fine brush outlines on xuan paper × graphite, pale ochre and cinnabar × literati landscapes and historically appropriate Chinese artifacts",
+    "cover": "frame",
+    "colors": {
+      "paper": "F5F0E5",
+      "surface": "FCF8EE",
+      "ink": "252E2B",
+      "sub": "59635B",
+      "accent": "953D35",
+      "accent2": "58746E",
+      "tint": "E5E7DB",
+      "dark": "293833",
+      "line": "C3C8B9",
+      "headerInk": "FCF8EE"
+    },
+    "styleGuide": {
+      "motif": "ink",
+      "layoutRhythm": "诗句落在大块留白，章节让出远山横幅，史事通过纵向卷轴组织。",
+      "decorativeMotifs": "不规则墨线、层叠墨山和一枚朱印。",
+      "typography": "标题和引句用宋体，解释与图注用易读黑体。",
+      "antiPatterns": "大量满版卡片、多个印章、纹理压住原文。"
+    }
+  },
+  {
+    "id": "vibrant-workshop",
+    "name": "活力公开课 · 现代撞色",
+    "category": "创意工坊",
+    "description": "深紫正文搭配柚黄和珊瑚橙，适合任务驱动的复习与分享。",
+    "visualMotif": "选择一块撞色作为开场焦点，短标题用明确字号差。任务用交错色块、粗箭头与开放编号串联。相邻页面改变色块与留白比例。",
+    "imageStyle": "Bold screen-print and flat graphics × plum, grapefruit coral and citrus yellow × collaborative classroom with tactile activity materials",
+    "cover": "open",
+    "colors": {
+      "paper": "FFF5E8",
+      "surface": "FFFCF5",
+      "ink": "2D2142",
+      "sub": "624C68",
+      "accent": "A93D60",
+      "accent2": "BF5542",
+      "tint": "FFD769",
+      "dark": "30224C",
+      "line": "E7BBA9",
+      "headerInk": "FFFCF5"
+    },
+    "styleGuide": {
+      "motif": "blocks",
+      "layoutRhythm": "用不等宽色块区分挑战、操作和回看，展示页优先突出学生作品。",
+      "decorativeMotifs": "交错珊瑚与柚黄、有角度的切线、信息箭头。",
+      "typography": "厚重无衬线标题，任务词短而粗，正文避免大段彩字。",
+      "antiPatterns": "所有任务使用同色同宽标题，或堆叠无意义装饰。"
+    }
+  },
+  {
+    "id": "ink-notes",
+    "name": "手稿批注 · 蓝墨札记",
+    "category": "语文人文",
+    "description": "蓝墨手绘括注与人物档案，适合文本批读、人物关系和史料研读。",
+    "visualMotif": "蓝墨不规则手绘括号、圈注、三段短划线。",
+    "imageStyle": "Ink-pen drawing on cream notebook paper, layered paper relief, midnight blue and muted red, close-up archival school artifacts in side light",
+    "cover": "frame",
+    "colors": {
+      "paper": "F5F1E7",
+      "surface": "FFFBF0",
+      "ink": "242B39",
+      "sub": "4E5C6F",
+      "accent": "274C82",
+      "accent2": "98564A",
+      "tint": "E4EAF3",
+      "dark": "263854",
+      "line": "C5C3BC",
+      "headerInk": "FFFFFF"
+    },
+    "styleGuide": {
+      "motif": "notebook",
+      "layoutRhythm": "手稿大标题配一块档案位，由证据括注过渡到开放分支。",
+      "decorativeMotifs": "蓝墨不规则手绘括号、圈注、三段短划线。",
+      "typography": "黑体正文保证投影清晰，标题用宋体，手写感只用于标注。",
+      "antiPatterns": "反复用实色卡片盖住笔迹，或整页用难辨识的手写字体。"
+    }
+  },
+  {
+    "id": "photo-editorial",
+    "name": "摄影图志 · 现场观察",
+    "category": "公开示范",
+    "description": "大幅现场影像配编辑式图注，适合地理观察、馆校实践和公开课导入。",
+    "visualMotif": "细图注线、双联取景框和少量区隔条。",
+    "imageStyle": "Documentary environmental photography, natural side lighting and editorial crop, sage and ochre color grading, honest field details and depth of field",
+    "cover": "split",
+    "colors": {
+      "paper": "EDEAE3",
+      "surface": "F7F4EC",
+      "ink": "232B25",
+      "sub": "4F5851",
+      "accent": "255443",
+      "accent2": "9D5634",
+      "tint": "DCE7DF",
+      "dark": "18332D",
+      "line": "B7C3B5",
+      "headerInk": "FFFFFF"
+    },
+    "styleGuide": {
+      "motif": "photograph",
+      "layoutRhythm": "封面和转场让主图占最大面积；内容以双联合图或一图一问接续。",
+      "decorativeMotifs": "细图注线、双联取景框和少量区隔条。",
+      "typography": "可投影的粗黑体标题、简短小段正文、图注位于图边。",
+      "antiPatterns": "一组无关小图均分主次，或教学文字横跨主体。"
+    }
+  },
+  {
+    "id": "data-journalism",
+    "name": "数据报道 · 证据版面",
+    "category": "汇报展示",
+    "description": "把证据、变化和关键数值组织在编辑网格中，适合项目汇报与调查结果展示。",
+    "visualMotif": "细栏线、关键数字基线、稀疏数据注记。",
+    "imageStyle": "Data-editorial flat illustration with shallow extruded geometric forms, moss and terracotta, independently recognizable field samples against warm paper",
+    "cover": "band",
+    "colors": {
+      "paper": "F4F6EB",
+      "surface": "FDFEF6",
+      "ink": "252C23",
+      "sub": "4A584A",
+      "accent": "235D49",
+      "accent2": "96552A",
+      "tint": "E1EAD8",
+      "dark": "203A32",
+      "line": "B9C8B6",
+      "headerInk": "FFFFFF"
+    },
+    "styleGuide": {
+      "motif": "newsroom",
+      "layoutRhythm": "以图表为脊柱，交替使用主指标加伴随图、共享尺度小多图和结论侧栏。",
+      "decorativeMotifs": "细栏线、关键数字基线、稀疏数据注记。",
+      "typography": "先显示结论标题，再用等宽数字与高对比数据标签对齐。",
+      "antiPatterns": "虚构统计样本、无单位刻度、用立体透视变形数量，或密集网格遮挡数据。"
+    }
+  },
+  {
+    "id": "paper-cut",
+    "name": "彩纸剪影 · 叠层工坊",
+    "category": "创意工坊",
+    "description": "纸片层叠形成景深，适合制作步骤、艺术创作和场景复述。",
+    "visualMotif": "不规则剪纸轮廓、叠层波边和一个挖孔圆窗。",
+    "imageStyle": "Hand-cut colored card stock, stacked physical paper relief with crisp edges and subtle contact shadows, berry and teal on cream, classroom craft objects",
+    "cover": "open",
+    "colors": {
+      "paper": "FFF3E0",
+      "surface": "FFF8ED",
+      "ink": "372D3C",
+      "sub": "635162",
+      "accent": "963E5E",
+      "accent2": "287479",
+      "tint": "F1DCD9",
+      "dark": "413052",
+      "line": "D3A9B1",
+      "headerInk": "FFFFFF"
+    },
+    "styleGuide": {
+      "motif": "cutout",
+      "layoutRhythm": "从一张主题剪影进入分层过程，步骤用错落标签或顺次展开的页签。",
+      "decorativeMotifs": "不规则剪纸轮廓、叠层波边和一个挖孔圆窗。",
+      "typography": "粗圆黑体作标题，正文简短且避开裁切边缘。",
+      "antiPatterns": "每层都加粗描边、强阴影，或让装饰轮廓与正文相切。"
+    }
+  },
+  {
+    "id": "memphis",
+    "name": "孟菲斯乐园 · 任务撞色",
+    "category": "创意工坊",
+    "description": "几何撞色与跳点流程强化行动顺序，适合挑战任务、互动热身和分组创意。",
+    "visualMotif": "圆、三角和折线作节拍，装饰只放边缘和焦点四周。",
+    "imageStyle": "Playful 3D Memphis geometry in matte clay, plum outlines, golden yellow, lilac and teal, directional studio light and readable silhouettes",
+    "cover": "open",
+    "colors": {
+      "paper": "FCF2DE",
+      "surface": "FFF8E9",
+      "ink": "28253D",
+      "sub": "564867",
+      "accent": "7B3BA5",
+      "accent2": "16736D",
+      "tint": "F5C95C",
+      "dark": "392554",
+      "line": "D4A9C9",
+      "headerInk": "FFFFFF"
+    },
+    "styleGuide": {
+      "motif": "confetti",
+      "layoutRhythm": "每页用一块大几何形构成焦点，任务沿折线经过三站，复盘留出整块干净底面。",
+      "decorativeMotifs": "圆、三角和折线作节拍，装饰只放边缘和焦点四周。",
+      "typography": "重黑体大标题，任务词用有节奏的字重变化，解释回到常规字重。",
+      "antiPatterns": "满页散落同等重量的五彩图形，或多种正文颜色并排。"
+    }
+  },
+  {
+    "id": "sketch-notes",
+    "name": "涂鸦图解 · 学习路线",
+    "category": "新授讲学",
+    "description": "粉彩手绘和可追踪的路径，适合问题链、阅读策略与方法示范。",
+    "visualMotif": "粉彩轻涂边、路径跳点、手绘波线和少量星芒。",
+    "imageStyle": "Pastel pencil and marker sketchbook illustration, cut-out classroom objects with slight depth, lavender and mint, warm paper and gentle overhead light",
+    "cover": "open",
+    "colors": {
+      "paper": "FEF4E8",
+      "surface": "FFF9F1",
+      "ink": "302B42",
+      "sub": "595572",
+      "accent": "74448B",
+      "accent2": "2C726C",
+      "tint": "EAE0F6",
+      "dark": "3E3152",
+      "line": "C9B4D5",
+      "headerInk": "FFFFFF"
+    },
+    "styleGuide": {
+      "motif": "sketch",
+      "layoutRhythm": "从一个问题气泡起步，沿涂鸦路径建立步骤；示例页用一主图和支线标注。",
+      "decorativeMotifs": "粉彩轻涂边、路径跳点、手绘波线和少量星芒。",
+      "typography": "可读黑体配略带手写节奏的短题签，标注相邻对齐。",
+      "antiPatterns": "用装饰贴纸代替关系线，或把讲解稿写成整张手账。"
+    }
+  },
+  {
+    "id": "vintage-poster",
+    "name": "复古海报 · 主题展映",
+    "category": "汇报展示",
+    "description": "暖赭印刷色和大幅主题剪影，适合成果展映、历史事件陈列和阶段回顾。",
+    "visualMotif": "大圆印、地平线宽色带、印刷错位的双边线。",
+    "imageStyle": "Reduced lithographic travel poster with subtle ink grain, embossed paper depth, tobacco and rust with moss and sun-gold, single bold silhouette",
+    "cover": "split",
+    "colors": {
+      "paper": "F6E8CE",
+      "surface": "FCF1DB",
+      "ink": "382B24",
+      "sub": "655143",
+      "accent": "9D4029",
+      "accent2": "4C6555",
+      "tint": "EED3A4",
+      "dark": "492B27",
+      "line": "D3AC81",
+      "headerInk": "FFFFFF"
+    },
+    "styleGuide": {
+      "motif": "poster",
+      "layoutRhythm": "用一个巨型日轮立主题；故事沿地平线展开，结果页保留一处显著结论。",
+      "decorativeMotifs": "大圆印、地平线宽色带、印刷错位的双边线。",
+      "typography": "海报式粗标题和短副题，内页恢复稳健字距和清晰数值。",
+      "antiPatterns": "让仿旧纹理盖住正文，或把每张都设计成一张海报封面。"
+    }
+  },
+  {
+    "id": "glassmorphism",
+    "name": "晶透叠页 · 项目展示",
+    "category": "汇报展示",
+    "description": "暗底上分层呈现关键数据和作品，适合项目进展、成果路演与综合评价。",
+    "visualMotif": "透色面、细亮边和柔和斜光，保持文字底面均匀。",
+    "imageStyle": "Translucent frosted acrylic 3D forms, layered navy and lilac with cool edge light, crisp readable silhouette and studio reflections",
+    "cover": "split",
+    "colors": {
+      "paper": "192539",
+      "surface": "253752",
+      "ink": "F5F5FC",
+      "sub": "C3CFE1",
+      "accent": "B4D7FF",
+      "accent2": "D5B8F3",
+      "tint": "354A68",
+      "dark": "101B30",
+      "line": "637C9B",
+      "headerInk": "17243B"
+    },
+    "styleGuide": {
+      "motif": "glass",
+      "layoutRhythm": "开场集中一个玻璃主层，正文以两到三块错位信息区呈现状态、证据和下一步。",
+      "decorativeMotifs": "透色面、细亮边和柔和斜光，保持文字底面均匀。",
+      "typography": "大号近白标题，辅助说明保持高对比，指标用等宽数字。",
+      "antiPatterns": "用滤镜模糊正文、重叠超过两层文字底板，或在每层重复阴影。"
+    }
+  },
+  {
+    "id": "dark-tech",
+    "name": "深空电路 · 科技研判",
+    "category": "理科探究",
+    "description": "暗底电路与荧青节点支持结构拆解、机制推演和技术原理演示。",
+    "visualMotif": "薄线路、直角转折、电路焊点和六边形节点。",
+    "imageStyle": "Isometric 3D electronic assemblies with crisp etched paths, graphite navy and luminous mint, technical product photography with reliable component geometry",
+    "cover": "band",
+    "colors": {
+      "paper": "131F2A",
+      "surface": "1D3040",
+      "ink": "ECFAF8",
+      "sub": "B3CCD1",
+      "accent": "79E4CE",
+      "accent2": "A5BCCB",
+      "tint": "253D4E",
+      "dark": "111824",
+      "line": "466376",
+      "headerInk": "13212C"
+    },
+    "styleGuide": {
+      "motif": "circuit",
+      "layoutRhythm": "用系统总图提出问题，按子系统切换焦点，关键变量以坐标或数值栏收束。",
+      "decorativeMotifs": "薄线路、直角转折、电路焊点和六边形节点。",
+      "typography": "无衬线大标题与等宽参数，对焦信息用荧青。",
+      "antiPatterns": "以无意义发光比拟数据变化，或用大量霓虹小字。"
+    }
+  },
+  {
+    "id": "soft-rounded",
+    "name": "云朵圆角 · 轻暖新课",
+    "category": "新授讲学",
+    "description": "奶白底和柔和圆形组织知识，适合低龄新授、步骤示范与温和课堂回顾。",
+    "visualMotif": "一致的大圆角、柔色圆形和温和分隔线。",
+    "imageStyle": "Soft 3D clay and felt objects, blush and teal on milk-white, gentle diffuse light and simplified elementary-school materials",
+    "cover": "open",
+    "colors": {
+      "paper": "FFF6F1",
+      "surface": "FFFBF8",
+      "ink": "382C3F",
+      "sub": "665568",
+      "accent": "874C73",
+      "accent2": "316A63",
+      "tint": "F4DEEA",
+      "dark": "4F3552",
+      "line": "D7B8CB",
+      "headerInk": "FFFFFF"
+    },
+    "styleGuide": {
+      "motif": "pills",
+      "layoutRhythm": "一块柔软的大色面承接题眼，步骤走胶囊链，平行内容用少量圆角板。",
+      "decorativeMotifs": "一致的大圆角、柔色圆形和温和分隔线。",
+      "typography": "圆黑大标题配常规正文，数值和关键动作加粗。",
+      "antiPatterns": "圆角卡铺满所有页面，浅色字盖着浅色边框。"
+    }
+  }
+]
